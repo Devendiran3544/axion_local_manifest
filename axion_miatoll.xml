@@ -4,7 +4,7 @@
   <!-- Device Tree -->
   <project name="Devendiran3544/device_xiaomi_miatoll"
            path="device/xiaomi/miatoll"
-           remote="github"
+      
            revision="lineage-23.1" />
 
   <!-- Kernel -->
