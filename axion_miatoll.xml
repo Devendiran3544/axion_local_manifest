@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Device Tree -->
+  <project name="Devendiran3544/device_xiaomi_miatoll"
+           path="device/xiaomi/miatoll"
+           remote="github"
+           revision="lineage-23.1" />
+
+  <!-- Kernel -->
+  <project name="Devendiran3544/kernel_xiaomi_sm6250"
+           path="kernel/xiaomi/sm6250"
+           remote="github"
+           revision="lineage-23.1" />
+
+  <!-- Vendor -->
+  <project name="Devendiran3544/vendor_xiaomi_miatoll"
+           path="vendor/xiaomi/miatoll"
+           remote="github"
+           revision="lineage-23.1" />
+
+</manifest>
